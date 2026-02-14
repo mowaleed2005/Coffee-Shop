@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    /* font-family: "Barlow", sans-serif;
+    font-family: "Fraunces", serif; */
+}
+
+header {
+    width: 100%;
+
+    .container {
+        .Logo {
+            width: 1270px;
+            max-width: 90%;
+            height: clamp(16px, 3vw, 24px);
+            display: flex;
+
+            a {
+                font-family: "Barlow", sans-serif;
+                font-weight: 700;
+                font-style: Bold;
+                font-size: 12px;
+                text-decoration: none;
+                color: var(--colors-neutral-500, #83888F);
+
+                &:hover {
+                    color: black;
+                }
+            }
+        }
+
+        .hero {
+
+            .content {
+                background-image: url(./About\ Image.png);
+                background-position: center;
+                height: clamp(400px, 3vw, 450px);
+                width: 1270px;
+                max-width: 90%;
+                gap: 10px;
+                border-radius: 16px;
+
+                .par {
+                    width: 445px;
+                    height: 176px;
+                    padding-left: 80px;
+
+                    span {
+                        font-family: "Fraunces", serif;
+                        font-weight: 900;
+                        font-style: Black;
+                        font-size: 40px;
+                    }
+
+                    p {
+                        font-family: "Barlow", sans-serif;
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 16px;
+                    }
+
+                    @media screen and (max-width: 767px) {
+                        width: 303px;
+                        height: 156px;
+                        padding-left: 24px;
+                    }
+                }
+            }
+
+        }
+    }
+
+
+}
+
+.sec1 {
+    padding-top: clamp(80px, 12vw, 140px);
+
+    .content {
+        width: 1110px;
+        max-width: 90%;
+        /* height: 520px; */
+        gap: clamp(48px, 3vw, 125px);
+
+        @media screen and(max-width: 992px) {
+            gap: 48PX;
+        }
+
+        img {
+            width: 445px;
+            height: 520px;
+
+
+            @media screen and (max-width: 767px) {
+                width: 280px;
+            }
+
+            @media screen and (min-width:768px) and (max-width: 992px) {
+                width: 343px;
+                height: 400px;
+            }
+        }
+
+        .par {
+            span {
+                font-family: "Fraunces", serif;
+                font-weight: 900;
+                font-style: Black;
+                font-size: clamp(28px, 5vw, 40px);
+            }
+
+            p {
+                font-family: "Barlow", sans-serif;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 160%;
+            }
+        }
+    }
+}
+
+.sec2 {
+    width: 100%;
+    padding-top: 228px;
+
+    @media screen and (max-width: 992px) {
+        padding-top: 320px;
+    }
+
+    .content {
+        width: 1280px;
+        height: 434px;
+        gap: clamp(38px, 3vw, 130px);
+        background: #2C343E;
+        position: relative;
+
+        /* @media screen and (max-width: 992px) {
+            height: 399px;
+        }
+
+        @media screen and (max-width: 768px) {
+            height: 508px;
+        } */
+
+
+
+        .par {
+            width: 550px;
+            max-width: 90%;
+            gap: 32px;
+            padding-left: 80px;
+
+            @media screen and (max-width: 992px) {
+                padding-left: 0;
+                padding-right: 0;
+                padding-top: 140px;
+            }
+
+            span {
+                font-family: "Fraunces", serif;
+                font-weight: 900;
+                font-size: clamp(32px, 4vw, 40px);
+            }
+
+            p {
+                font-family: "Barlow", sans-serif;
+                font-weight: 400;
+                /* font-style: Regular; */
+                font-size: 16px;
+                color: #fefcf7b8;
+            }
+        }
+
+        img {
+            position: absolute;
+            width: 445px;
+            height: 474px;
+            top: -88px;
+            left: 750px;
+            object-fit: cover;
+
+            @media screen and (max-width: 992px) {
+                width: 573px;
+                height: 300px;
+                top: -224px;
+                left: 98px;
+            }
+
+            @media screen and (max-width: 767px) {
+                width: 70%;
+                height: 156px;
+                left: 32px;
+                top: -82px;
+            }
+
+
+        }
+    }
+}
+
+.location {
+    width: 100%;
+
+    .content {
+        width: 1045px;
+        max-width: 90%;
+        gap: 64px;
+        padding-top: clamp(80px, 13vw, 140px);
+
+
+        .top {
+            font-family: "Fraunces", serif;
+            font-weight: 900;
+            font-style: Black;
+            font-size: 24px;
+            color: var(--colors-neutral-500, #83888F);
+        }
+
+        .down {
+            width: 100%;
+
+            span {
+                font-family: "Fraunces", serif;
+                font-weight: 900;
+                font-size: 32px;
+            }
+
+            p {
+                font-family: "Barlow", sans-serif;
+                font-weight: 400;
+                font-size: 16px;
+                color: var(--colors-neutral-900, #333D4B);
+            }
+        }
+    }
+}
+
+footer {
+    width: 100%;
+    padding-top: clamp(80px, 4vw, 140px);
+    padding-bottom: 1rem;
+
+    .perant {
+        width: 1280px;
+        max-width: 90%;
+        background: var(--colors-neutral-900, #333D4B);
+
+        @media screen and (max-width: 768px) {
+            height: 180px;
+        }
+
+        .content {
+            width: 1120px;
+            max-width: 90%;
+
+            img {
+                @media screen and (max-width: 992px) {
+                    width: 160px;
+                }
+            }
+
+            nav {
+                a {
+                    font-family: "Barlow", sans-serif;
+                    font-weight: 700;
+                    font-style: Bold;
+                    font-size: 12px;
+                    letter-spacing: 0.92px;
+                    text-transform: uppercase;
+                    color: var(--colors-neutral-500, #83888F);
+                    text-decoration: none;
+                }
+            }
+
+            .media {
+                gap: 16px;
+
+                img {
+                    width: 24px;
+                    height: 24px;
+                }
+            }
+        }
+    }
+}
